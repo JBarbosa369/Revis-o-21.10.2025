@@ -26,3 +26,9 @@ if (numeroInteiro % 2 === 0) {
 else {
     console.log("Serviço Nacional de Aprendizagem Industrial");
 }
+//7-Faça um prompt para guardar o nome;
+let nome = prompt("Digite seu nome:");
+//8-Faça um prompt perguntando o que ele gosta de fazer entre:ver filmes,comer ou durmir,e guarde o que ele gosta em uma variavel
+let atividade = prompt("O que você gosta de fazer? (ver filmes, comer ou dormir)");
+//9-Faça um alert mostranto o nome e o que ele gosta de fazer
+alert(`Olá ${nome}, você gosta de ${atividade}.`);
